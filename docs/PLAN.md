@@ -13,8 +13,8 @@
 ## 目录结构（随阶段逐步出现）
 
 ```
-first_project/
-├── cmd/goredis/main.go          # 入口：读取配置，启动服务，处理信号
+mini-redis/
+├── cmd/mini-redis/main.go       # 入口：读取配置，启动服务，处理信号
 ├── internal/
 │   ├── config/                  # 配置项（端口、AOF 开关、fsync 策略）
 │   ├── resp/                    # RESP 解析器 + 回复编码

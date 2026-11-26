@@ -1,6 +1,6 @@
 # 编译产物
-/goredis
-/goredis.exe
+/mini-redis
+/mini-redis.exe
 /bin/
 *.exe
 *.test

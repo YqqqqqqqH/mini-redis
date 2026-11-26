@@ -1,4 +1,4 @@
-# goredis
+# mini-redis
 
 用 Go 从零实现的、兼容 Redis 协议（RESP2）的内存数据库。可以直接用 `redis-cli` 或任何 Redis 客户端连接。
 
@@ -20,7 +20,7 @@
 需要 Go 1.27 或更新版本。
 
 ```powershell
-go run ./cmd/goredis
+go run ./cmd/mini-redis
 ```
 
 ## 文档

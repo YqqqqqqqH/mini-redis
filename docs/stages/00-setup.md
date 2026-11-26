@@ -39,8 +39,8 @@ sudo apt update && sudo apt install -y redis-server redis-tools
 ## 3. 常用命令
 
 ```powershell
-go run ./cmd/goredis      # 编译并运行
-go build ./cmd/goredis    # 只编译，生成 goredis.exe
+go run ./cmd/mini-redis      # 编译并运行
+go build ./cmd/mini-redis    # 只编译，生成 mini-redis.exe
 go vet ./...              # 静态检查常见错误
 gofmt -l .                # 列出格式不规范的文件（没输出 = 都规范）
 go test ./...             # 运行全部测试（第 1 阶段开始才有测试）
@@ -50,16 +50,16 @@ go test ./...             # 运行全部测试（第 1 阶段开始才有测试�
 
 本阶段代码很少：
 
-1. `go.mod`：模块路径 `github.com/skeelebalcitis-ai/first_project` 和 Go 版本。
-2. `cmd/goredis/main.go`：程序入口，目前只打印一行字。
+1. `go.mod`：模块路径 `github.com/YqqqqqqqH/mini-redis` 和 Go 版本。
+2. `cmd/mini-redis/main.go`：程序入口，目前只打印一行字。
 3. `.gitignore`、`.gitattributes`：哪些文件不进仓库、换行符怎么统一。
 4. [ADR-001](../decisions/001-stdlib-only-and-layout.md)：为什么只用标准库、为什么这样分目录。
 
 ## 5. 动手练习
 
-1. 改 `main.go` 里打印的文字，用 `go run ./cmd/goredis` 运行。
+1. 改 `main.go` 里打印的文字，用 `go run ./cmd/mini-redis` 运行。
 2. 在 `main` 函数里加一行 `x := 1`，但不使用 `x`，运行一次，读懂报错信息。再加一个没用到的 `import "os"`，看看报什么错。
-3. 改回去，用 `go build ./cmd/goredis` 生成 `goredis.exe` 并运行它。
+3. 改回去，用 `go build ./cmd/mini-redis` 生成 `mini-redis.exe` 并运行它。
 
 ## 6. 自测题
 
@@ -68,7 +68,7 @@ go test ./...             # 运行全部测试（第 1 阶段开始才有测试�
 <details>
 <summary>1. go.mod 里的 module 路径有什么用？</summary>
 
-它是本项目所有包的导入前缀。比如以后 `main.go` 要用解析器，就写 `import "github.com/skeelebalcitis-ai/first_project/internal/resp"`。它通常和仓库地址一致，这样别人用 `go get` 时能找到代码。
+它是本项目所有包的导入前缀。比如以后 `main.go` 要用解析器，就写 `import "github.com/YqqqqqqqH/mini-redis/internal/resp"`。它通常和仓库地址一致，这样别人用 `go get` 时能找到代码。
 </details>
 
 <details>

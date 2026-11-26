@@ -1,3 +1,3 @@
-module github.com/skeelebalcitis-ai/first_project
+module github.com/YqqqqqqqH/mini-redis
 
 go 1.27.4
