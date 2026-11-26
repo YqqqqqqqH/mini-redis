@@ -1,0 +1,2 @@
+# 仓库里统一用 LF 换行，Windows 和 WSL 看到的文件一致，gofmt 也不会报差异
+* text=auto eol=lf

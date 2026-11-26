@@ -1,0 +1,22 @@
+# 编译产物
+/goredis
+/goredis.exe
+/bin/
+*.exe
+*.test
+
+# 运行时数据（AOF 持久化文件）
+*.aof
+appendonly*
+
+# 测试与性能分析输出
+*.out
+*.prof
+coverage.*
+
+# 编辑器
+.idea/
+.vscode/
+
+# 个人笔记（不公开）
+/private/
